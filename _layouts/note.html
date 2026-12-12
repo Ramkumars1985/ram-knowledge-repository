@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{% assign notes = site.pages | where: "area", page.area | sort: "seq" %}
+{% assign area = site.areas | where: "key", page.area | first %}
+{% for n in notes %}{% if n.url == page.url %}{% assign i = forloop.index0 %}{% endif %}{% endfor %}
+{% assign prev_i = i | minus: 1 %}{% assign next_i = i | plus: 1 %}
+<header class="bar">
+  <div class="wrap bar-row">
+    <nav class="crumb"><a href="{{ '/' | relative_url }}">Home</a> › <a href="{{ '/' | append: page.area | append: '/' | relative_url }}">{{ area.name }}</a> › {{ page.section }}</nav>
+    {% if page.reviewed %}<span class="pill">Reviewed {{ page.reviewed | date: "%-d %b %Y" }}</span>{% endif %}
+  </div>
+</header>
+<main class="wrap note{% if page.section == 'Viewpoints' %} is-view{% endif %}">
+  <h1 class="serif">{{ page.title }}</h1>
+  {% if page.summary %}<div class="oneline"><span>In one line</span><p>{{ page.summary }}</p></div>{% endif %}
+  <article class="prose">{{ content }}</article>
+  <nav class="pager">
+    {% if i > 0 %}{% assign p = notes[prev_i] %}<a href="{{ p.url | relative_url }}">← {{ p.title }}</a>{% else %}<span></span>{% endif %}
+    {% if next_i < notes.size %}{% assign nx = notes[next_i] %}<a class="next" href="{{ nx.url | relative_url }}">{{ nx.title }} →</a>{% endif %}
+  </nav>
+</main>

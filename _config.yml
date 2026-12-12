@@ -1,3 +1,21 @@
-title: Ram's Knowledge Repository
-description: Revision notes on ontology, data and AI
-theme: jekyll-theme-cayman
+title: Knowledge consolidation
+author: Ram Kumar
+tagline: Data enthusiast
+description: Study notes, one idea per page, a picture first.
+baseurl: /ram-knowledge-repository
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude: [README.md, NOTE-STANDARD.md, notes.zip]
+areas:
+  - key: knowledge-graphs
+    name: Knowledge graphs
+    blurb: openHPI course by Prof. Harald Sack and Dr. Mehwish Alam
+    sections:
+      - Course overview
+      - "Lecture 1 · Knowledge graphs in the Web of Data"
+      - "Lecture 2 · Basic semantic technologies"
+      - "Lecture 3 · Querying RDF with SPARQL"
+      - "Lecture 4 · Knowledge representation with ontologies"
+      - "Lecture 5 · Knowledge graph applications"
+      - "Lecture 6 · Advanced knowledge graph applications"

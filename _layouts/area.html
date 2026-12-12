@@ -1,0 +1,31 @@
+---
+layout: default
+---
+{% assign area = site.areas | where: "key", page.area_index | first %}
+{% assign notes = site.pages | where: "area", area.key | sort: "seq" %}
+<header class="bar tall">
+  <div class="wrap">
+    <nav class="crumb"><a href="{{ '/' | relative_url }}">Home</a> › {{ area.name }}</nav>
+    <h1 class="serif">{{ area.name }}</h1>
+    <p class="sub">{{ area.blurb }}{% if notes.size > 0 %} · {{ notes.size }} notes{% endif %}</p>
+  </div>
+</header>
+<main class="wrap">
+  {% for s in area.sections %}
+  {% assign group = notes | where: "section", s %}
+  {% if group.size > 0 %}
+  <h2 class="sec">{{ s }}</h2>
+  <div class="cards">
+    {% for n in group %}
+    <a class="card" href="{{ n.url | relative_url }}">
+      <strong>{{ n.title }}</strong>
+      <span>{{ n.summary }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+  {% endfor %}
+  {% if notes.size == 0 %}
+  <div class="empty"><strong>Notes coming soon</strong><span>Pages are added here as each lecture is written.</span></div>
+  {% endif %}
+</main>
