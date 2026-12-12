@@ -28,6 +28,7 @@ flowchart LR
 - **Linked Data** uses a small selection of these technologies
 
 ## Course map
+
 | Lecture | Topic | Covers |
 | --- | --- | --- |
 | 1 | Knowledge graphs in the Web of Data | Data, information, knowledge · representing knowledge · Semantic Web · Linked Data |
@@ -38,6 +39,7 @@ flowchart LR
 | 6 | Advanced applications | Embeddings · completion · mappings and alignment · semantic search |
 
 ## Course books
+
 | Book | Access |
 | --- | --- |
 | Heath and Bizer, *Linked Data: Evolving the Web into a Global Data Space* (2011) | Free HTML at [linkeddatabook.com](http://linkeddatabook.com/editions/1.0/) |

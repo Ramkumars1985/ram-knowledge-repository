@@ -24,6 +24,7 @@ flowchart BT
 - To share knowledge, people and machines need a common language
 
 ## How each level is reached
+
 | Step | Means | Whale example |
 | --- | --- | --- |
 | Convention (data → information) | Applying an agreed rule for what a symbol means | "33.6" becomes "33.6 m": "m" means metres |
@@ -31,6 +32,7 @@ flowchart BT
 | Contemplation (knowledge → wisdom) | Reflecting and judging what it means | It's the largest animal on Earth, so worth protecting |
 
 ## Compare
+
 | Layer of a common language | What it adds |
 | --- | --- |
 | Syntax | Shared symbols and concepts |
