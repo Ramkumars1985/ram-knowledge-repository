@@ -87,3 +87,10 @@ a{color:var(--p600)}
 @media (min-width:900px){.prose > section.wide table{display:table;width:100%}}
 .figure{margin:12px 0 4px;text-align:center}
 .figure svg{height:auto}
+.prose > section.wide .figure{margin:8px 0 16px}
+@media (max-width:899px){
+  .figure{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .figure svg{min-width:520px}
+  .prose th,.prose td{min-width:120px}
+  .prose th:first-child,.prose td:first-child{min-width:96px}
+}

@@ -25,6 +25,7 @@
     out.forEach(sec => {
       const t = sec.querySelector("table");
       if (t && t.rows[0] && t.rows[0].cells.length >= 3) sec.classList.add("wide");
+      if (sec.querySelector("h2") && sec.querySelector(".figure")) sec.classList.add("wide");
       if (!sec.textContent.trim() && !sec.querySelector("*")) return;
       prose.appendChild(sec);
     });

@@ -32,6 +32,28 @@ flowchart BT
 | Contemplation (knowledge → wisdom) | Reflecting and judging what it means | It's the largest animal on Earth, so worth protecting |
 
 ## Compare
+<div class="figure" markdown="0">
+<svg viewBox="0 0 640 240" role="img" aria-label="Language layers staircase" style="width:100%;max-width:640px;font-family:Inter,system-ui,sans-serif">
+<defs><marker id="ar-Langua" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#534AB7"/></marker></defs>
+<rect x="20" y="186" width="112" height="44" rx="8" fill="#EEEDFE" stroke="#7F77DD"/>
+<text x="76" y="208" text-anchor="middle" font-size="14" font-weight="600" fill="#26215C">Syntax</text>
+<text x="76" y="225" text-anchor="middle" font-size="12" fill="#3C3489">symbols</text>
+<rect x="142" y="152" width="112" height="78" rx="8" fill="#EEEDFE" stroke="#7F77DD"/>
+<text x="198" y="174" text-anchor="middle" font-size="14" font-weight="600" fill="#26215C">Semantics</text>
+<text x="198" y="191" text-anchor="middle" font-size="12" fill="#3C3489">meaning</text>
+<rect x="264" y="118" width="112" height="112" rx="8" fill="#EEEDFE" stroke="#7F77DD"/>
+<text x="320" y="140" text-anchor="middle" font-size="14" font-weight="600" fill="#26215C">Taxonomy</text>
+<text x="320" y="157" text-anchor="middle" font-size="12" fill="#3C3489">categories</text>
+<rect x="386" y="84" width="112" height="146" rx="8" fill="#EEEDFE" stroke="#7F77DD"/>
+<text x="442" y="106" text-anchor="middle" font-size="14" font-weight="600" fill="#26215C">Thesaurus</text>
+<text x="442" y="123" text-anchor="middle" font-size="12" fill="#3C3489">associations</text>
+<rect x="508" y="50" width="112" height="180" rx="8" fill="#534AB7" stroke="#7F77DD"/>
+<text x="564" y="72" text-anchor="middle" font-size="14" font-weight="600" fill="#fff">Ontology</text>
+<text x="564" y="89" text-anchor="middle" font-size="12" fill="#EEEDFE">rules</text>
+<path d="M30 20 H590" stroke="#888780" stroke-width="1" marker-end="url(#ar-Langua)"/>
+<text x="30" y="14" font-size="12" fill="#888780">more shared meaning, more formal</text>
+</svg>
+</div>
 
 | Layer of a common language | What it adds |
 | --- | --- |

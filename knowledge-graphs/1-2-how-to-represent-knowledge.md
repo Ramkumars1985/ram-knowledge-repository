@@ -57,6 +57,29 @@ reviewed: 2026-12-12
 **Context, experience and pragmatics** decide which concept a symbol calls up. Sender and receiver bring their own experience, so "Jaguar" can mean a car to one and a cat to the other.
 
 ## Why natural language is hard for machines
+<div class="figure" markdown="0">
+<svg viewBox="0 0 640 222" role="img" aria-label="Encoding channel decoding model" style="width:100%;max-width:640px;font-family:Inter,system-ui,sans-serif">
+<defs><marker id="ar-Encodi" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#534AB7"/></marker></defs>
+<rect x="10" y="10" width="190" height="200" rx="12" fill="#EEEDFE" stroke="#7F77DD"/>
+<text x="105" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="#26215C">Sender</text>
+<rect x="440" y="10" width="190" height="200" rx="12" fill="#EEEDFE" stroke="#7F77DD"/>
+<text x="535" y="36" text-anchor="middle" font-size="15" font-weight="600" fill="#26215C">Receiver</text>
+<rect x="45" y="56" width="120" height="34" rx="8" fill="#fff" stroke="#7F77DD"/><text x="105" y="78" text-anchor="middle" font-size="13" fill="#26215C">Message</text>
+<rect x="45" y="160" width="120" height="34" rx="8" fill="#fff" stroke="#7F77DD"/><text x="105" y="182" text-anchor="middle" font-size="13" fill="#26215C">Information</text>
+<rect x="475" y="56" width="120" height="34" rx="8" fill="#fff" stroke="#7F77DD"/><text x="535" y="78" text-anchor="middle" font-size="13" fill="#26215C">Message</text>
+<rect x="475" y="160" width="120" height="34" rx="8" fill="#fff" stroke="#7F77DD"/><text x="535" y="182" text-anchor="middle" font-size="13" fill="#26215C">Information</text>
+<path d="M105 158 V94" stroke="#534AB7" stroke-width="1.5" marker-end="url(#ar-Encodi)"/><text x="112" y="130" font-size="12" fill="#3C3489">encoding</text>
+<path d="M535 92 V156" stroke="#534AB7" stroke-width="1.5" marker-end="url(#ar-Encodi)"/><text x="542" y="130" font-size="12" fill="#3C3489">decoding</text>
+<rect x="215" y="52" width="210" height="42" rx="8" fill="#FCEBEB" stroke="#A32D2D" stroke-dasharray="5 4"/>
+<text x="320" y="70" text-anchor="middle" font-size="13" font-weight="600" fill="#A32D2D">Channel</text>
+<text x="320" y="86" text-anchor="middle" font-size="12" fill="#A32D2D">1 · noise, information loss</text>
+<path d="M167 73 H211" stroke="#534AB7" stroke-width="1.5" marker-end="url(#ar-Encodi)"/>
+<path d="M427 73 H471" stroke="#534AB7" stroke-width="1.5" marker-end="url(#ar-Encodi)"/>
+<rect x="215" y="140" width="210" height="58" rx="8" fill="#FCEBEB" stroke="#A32D2D" stroke-dasharray="5 4"/>
+<text x="320" y="164" text-anchor="middle" font-size="12" fill="#A32D2D">2 · encoding and decoding</text>
+<text x="320" y="182" text-anchor="middle" font-size="12" fill="#A32D2D">don't match</text>
+</svg>
+</div>
 
 | Problem | What happens | Example |
 | --- | --- | --- |
