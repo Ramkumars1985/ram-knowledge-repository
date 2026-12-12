@@ -14,6 +14,22 @@
   <a href="{{ '/' | relative_url }}">Home</a>
   <a href="https://github.com/Ramkumars1985/ram-knowledge-repository">Source</a>
 </footer>
+<script>
+  document.querySelectorAll(".prose").forEach(prose => {
+    const kids = Array.from(prose.childNodes); let sec = null; const out = [];
+    kids.forEach(n => {
+      const isH2 = n.nodeType === 1 && n.tagName === "H2";
+      if (!sec || isH2) { sec = document.createElement("section"); out.push(sec); }
+      sec.appendChild(n);
+    });
+    out.forEach(sec => {
+      const t = sec.querySelector("table");
+      if (t && t.rows[0] && t.rows[0].cells.length >= 3) sec.classList.add("wide");
+      if (!sec.textContent.trim() && !sec.querySelector("*")) return;
+      prose.appendChild(sec);
+    });
+  });
+</script>
 <script type="module">
   const blocks = document.querySelectorAll("div.language-mermaid, pre > code.language-mermaid");
   if (blocks.length) {
