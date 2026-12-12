@@ -85,3 +85,5 @@ a{color:var(--p600)}
   .note .oneline{max-width:820px}
 }
 @media (min-width:900px){.prose > section.wide table{display:table;width:100%}}
+.figure{margin:12px 0 4px;text-align:center}
+.figure svg{height:auto}
