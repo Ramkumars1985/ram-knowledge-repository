@@ -97,5 +97,12 @@ reviewed: 2026-12-12
 
 > **My view:** Formal representation is what lets a machine read "Jaguar" the same way every time, which plain text can't guarantee.
 
+## From the lecture
+- Communication example: speaking in a noisy room full of people, where the listener misses words (noise and information loss)
+- The meaning triangle goes back to Aristotle, though Ogden and Richards drew it in the 1920s
+- Linguist Ferdinand de Saussure's line "I'm a linguist, I love language more than most people" shows ambiguity in a whole sentence, not just a word
+- **Formal knowledge representation** is a field of AI: it captures concepts, properties, relations and entities of a domain as structured data
+- Machines must **understand**, not just parse: like an HTML parser, reading correctly isn't enough; they must interpret and act correctly
+
 ## Sources
-Knowledge Graphs (openHPI 2020), Lecture 1.2, Prof. Harald Sack and Dr. Mehwish Alam · Semiotic triangle: Ogden and Richards, *The Meaning of Meaning* (1923) · Communication model: Meinel and Sack, *Digital Communication* (Springer, 2014)
+Knowledge Graphs (openHPI 2020), Lecture 1.2 (slides and video), Prof. Harald Sack and Dr. Mehwish Alam · Semiotic triangle: Ogden and Richards, *The Meaning of Meaning* (1923) · Communication model: Meinel and Sack, *Digital Communication* (Springer, 2014)

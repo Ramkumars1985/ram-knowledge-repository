@@ -87,5 +87,12 @@ reviewed: 2026-12-12
 
 > **My view:** People fill gaps with experience; machines can't. A knowledge graph is how we hand machines the context and world knowledge they lack.
 
+## From the lecture
+- **"Climate change is the Everest of all problems":** "Everest" is ambiguous, but context makes it mean the highest, hardest problem
+- **Syntax:** a parser can confirm HTML is well-formed without understanding its content
+- **Context** includes the social setting: tone of voice, loudness, and who is listening
+- **Pragmatics:** the same words can be meant seriously, ironically or as a joke
+- **Experience:** someone who has only met kind people reads a message differently from someone used to a competitive world
+
 ## Sources
-Knowledge Graphs (openHPI 2020), Lecture 1.3, Prof. Harald Sack and Dr. Mehwish Alam · Meaning triangle: Ogden and Richards, *The Meaning of Meaning* (1923)
+Knowledge Graphs (openHPI 2020), Lecture 1.3 (slides and video), Prof. Harald Sack and Dr. Mehwish Alam · Meaning triangle: Ogden and Richards, *The Meaning of Meaning* (1923)

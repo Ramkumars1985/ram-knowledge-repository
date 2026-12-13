@@ -65,5 +65,12 @@ flowchart BT
 
 > **My view:** Most data platforms stop at information. Ontologies are what move an estate from information to knowledge that agents can use.
 
+## From the lecture
+- **Data** simply exists, with no significance beyond itself; **information** is data given meaning by connecting it to other data, useful or not
+- **Wisdom** comes from grasping the principles behind how knowledge connects; the whole climb from data to wisdom is **understanding**
+- Knowledge graphs work at the knowledge level: **knowledge is information enriched with semantics**, and the meaning is made explicit
+- **Justified true belief:** of everything I believe, some is true; knowledge is the part I'm also justified in believing (S knows P only if P is true, S believes P, and S is justified)
+- The whale has a Latin name, *Balaenoptera musculus*: a formal name is one step towards explicit meaning
+
 ## Sources
-Knowledge Graphs (openHPI 2020), Lecture 1.1, Prof. Harald Sack and Dr. Mehwish Alam · DIKW pyramid (Ackoff, 1989) · [The Analysis of Knowledge](https://plato.stanford.edu/entries/knowledge-analysis/), Stanford Encyclopedia of Philosophy
+Knowledge Graphs (openHPI 2020), Lecture 1.1 (slides and video), Prof. Harald Sack and Dr. Mehwish Alam · DIKW pyramid (Ackoff, 1989) · [The Analysis of Knowledge](https://plato.stanford.edu/entries/knowledge-analysis/), Stanford Encyclopedia of Philosophy
