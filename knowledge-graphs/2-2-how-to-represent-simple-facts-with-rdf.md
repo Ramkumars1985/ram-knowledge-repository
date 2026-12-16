@@ -5,14 +5,14 @@ area: knowledge-graphs
 section: "Lecture 2 · Basic semantic technologies"
 order: 2
 seq: 22
-summary: "RDF states every fact as a triple of subject, property and object; subject and property are URIs, the object is a URI or a plain value, and triples that share URIs join into a graph."
+summary: "RDF states every fact as a triple: subject, predicate (RDF calls it a property) and object. Triples that share URIs join into a graph."
 reviewed: 2026-12-16
 ---
 
 <div class="figure" markdown="0">
 <svg viewBox="0 0 640 304" role="img" aria-label="RDF graph: the greenhouse effect, its discoverer Joseph Fourier, his birth date and birthplace Auxerre, and Auxerre's country France" style="width:100%;max-width:640px;font-family:Inter,system-ui,sans-serif">
 <defs><marker id="mG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#534AB7"/></marker></defs>
-<text x="116" y="14" text-anchor="middle" font-size="12" fill="#888780">subject</text><text x="327" y="14" text-anchor="middle" font-size="12" fill="#888780">property</text><text x="510" y="14" text-anchor="middle" font-size="12" fill="#888780">object</text>
+<text x="116" y="14" text-anchor="middle" font-size="12" fill="#888780">subject</text><text x="327" y="14" text-anchor="middle" font-size="12" fill="#888780">predicate <tspan fill="#3C3489" font-weight="600">= property in RDF</tspan></text><text x="510" y="14" text-anchor="middle" font-size="12" fill="#888780">object</text>
 <rect x="16" y="24" width="200" height="40" rx="9" fill="#E6F1FB" stroke="#378ADD"/><text x="116" y="49" text-anchor="middle" font-size="14" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#0C447C">Greenhouse_effect</text>
 <path d="M218 44 H436" stroke="#534AB7" stroke-width="1.5" marker-end="url(#mG)"/><text x="327" y="36" text-anchor="middle" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#3C3489">dbo:discoveredIn</text>
 <rect x="440" y="24" width="140" height="40" rx="4" fill="#F1EFE8" stroke="#B4B2A9"/><text x="510" y="49" text-anchor="middle" font-size="14" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" fill="#444441">"1824"</text>
@@ -31,8 +31,8 @@ reviewed: 2026-12-16
 </div>
 
 ## Key points
-- RDF describes resources as **triples**: subject, property, object
-- Subject and property are **URIs**; the object is a URI or a **literal**
+- Every fact is a **triple**: subject, predicate (in RDF, the **property**), object
+- Subject and predicate are **URIs**; the object is a URI or a **literal**
 - Triples that share URIs join into one **graph**
 - **Literals** can carry a datatype (`xsd:date`) or a language tag (`@en`)
 - A **blank node** stands for something unnamed; nobody outside can refer to it
@@ -44,9 +44,15 @@ reviewed: 2026-12-16
 <http://dbpedia.org/resource/Greenhouse_effect> <http://dbpedia.org/ontology/discoveredIn> "1824" .
 ```
 
+| Subject | Predicate (= property in RDF) | Object |
+| --- | --- | --- |
+| `<http://dbpedia.org/resource/Greenhouse_effect>` | `<http://dbpedia.org/ontology/discoveredIn>` | `"1824"` |
+| the greenhouse effect | was discovered in | 1824 |
+| always a URI | always a URI | a URI or a literal |
+
+- The middle part is the **predicate**, as in a sentence; RDF calls it a **property**, so here the two words mean the same thing
 - URIs go in angle brackets `< >`; literals go in double quotes
 - Every statement ends with a dot
-- In a sentence it's the *predicate*; in RDF it's called the **property**
 
 ## The parts of an RDF graph
 
@@ -54,7 +60,7 @@ reviewed: 2026-12-16
 | --- | --- | --- |
 | Individuals (entities) | things, each named by a URI | Greenhouse_effect, Joseph_Fourier, Auxerre, France |
 | Classes | groups of individuals | the categories Climate change and Atmosphere |
-| Properties | relations, also named by URIs | discoverer, birthPlace, country |
+| Properties | the predicates: relations, also named by URIs | discoverer, birthPlace, country |
 | Literals | values with no existence of their own | "1824", "1768-03-21", Auxerre's latitude 47.7986 |
 | Vocabularies | shared sets of terms, grouped by namespace | DBpedia ontology, Dublin Core terms, W3C geo |
 
